@@ -1,0 +1,83 @@
+# Python
+__pycache__/
+*.py[cod]
+*.$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+.venv
+
+# Pycharm
+.idea/
+*.iml
+*.iws
+.idea_modules/
+
+# VS Code
+.vscode/
+
+# jupyter Notebook
+.ipynb_checkpoints
+
+# pytest
+.pytest_cache/
+.tox/
+.coverage
+.coverage.*
+htmlcov/
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+
+# Playwright
+playwright-report/
+test-results
+screenshots/
+reports/
+videos/
+traces/
+
+# Authentication & Secrets
+auth_de.json
+auth*.json
+*.env
+.env
+.env.local
+.env.*.local
+secrets.json
+credentials.json
+
+# Logs
+logs/
+*.log
+
+# Backup files
+*.bak
+
+
+# Compiled files
+*.pyc
+*.pyo
+*.pyd
+
+backup/
